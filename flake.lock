@@ -3,7 +3,6 @@
     "devshell": {
       "inputs": {
         "nixpkgs": [
-          "librelane_plugin_fabulous",
           "librelane",
           "nix-eda",
           "nixpkgs"
@@ -46,23 +45,25 @@
         "nix-eda": "nix-eda"
       },
       "locked": {
-        "lastModified": 1796648862,
-        "narHash": "sha256-/kUbTxU4p3cLfMnHr0e+ULQZTy1stAXG3vzRGC9dpgM=",
+        "lastModified": 1796909186,
+        "narHash": "sha256-lfTDNg9n4SlKUKQO0RMcEeBYAOmWKZrQs3xaB4zZ4no=",
         "owner": "librelane",
         "repo": "librelane",
-        "rev": "ad205bb27222391ad14740d71046f26e6fab5535",
+        "rev": "22d6368097ab36c5e3da253fbdefee67afd26df8",
         "type": "github"
       },
       "original": {
         "owner": "librelane",
-        "ref": "3.1.0rc1",
+        "ref": "dev",
         "repo": "librelane",
         "type": "github"
       }
     },
     "librelane_plugin_fabulous": {
       "inputs": {
-        "librelane": "librelane"
+        "librelane": [
+          "librelane"
+        ]
       },
       "locked": {
         "lastModified": 1796923212,
@@ -116,6 +117,7 @@
     },
     "root": {
       "inputs": {
+        "librelane": "librelane",
         "librelane_plugin_fabulous": "librelane_plugin_fabulous"
       }
     }
