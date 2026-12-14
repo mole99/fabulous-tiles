@@ -326,7 +326,7 @@ tile_densities = {
         },
         "gf180mcu*": {
             "gf180mcu_as_sc_mcu7t3v3": {
-                "LUT4x8_ha" : 96,
+                "LUT4x8_ha" : 85,
                 "*"         : None,
             },
             "*": {
